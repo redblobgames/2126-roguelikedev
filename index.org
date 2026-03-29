@@ -578,7 +578,7 @@ How about ~W A S D~ controls? Or maybe entirely mouse-driven?
     details summary { cursor: pointer; }
   </style>
 
-  Created 25 Jun 2021; &#160;
+  Created 25 Jun 2021;
   <!-- hhmts start -->Last modified: 31 Aug 2025<!-- hhmts end -->
 </x:footer>
 #+end_export
